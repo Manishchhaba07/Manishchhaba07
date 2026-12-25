@@ -1,78 +1,51 @@
+<h1 align="center">Hi there 👋 I'm Manish Chhaba</h1>
+
 <p align="center">
- <img width="100px" src="https://res.cloudinary.com/anuraghazra/image/upload/v1594908242/logo_ccswme.svg" align="center" alt="Github Readme Stats" />
- <h2 align="center">Profile 👤</h2>
+  <strong>Web Developer · Python Enthusiast · DSA Problem Solver</strong>
 </p>
 
-### Hi there 👋 I'm Manish Chhaba
+<p align="center">
+  <a href="https://www.linkedin.com/in/manish-chhaba-0b6319338/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Manish_Chhaba-0A66C2?style=for-the-badge"></a>
+  <a href="mailto:manishchhaba06@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-manishchhaba06@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Manishchhaba07&style=for-the-badge&color=3fb950">
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=Manishchhaba07" alt="Manishchhaba07" />
+### 👨‍💻 About Me
 
-<div>
-  <p>
-I'm a passionate <strong>Web Developer & Python enthusiast</strong> with a strong foundation in building web applications from the ground up — from concept and layout to programming and deployment.
-  </p>
-  <p>
-I love turning ideas into real-world web applications with my hand-on experiences on tech stuffs. I'm also deeply interested in <strong>AI/ML</strong> — working with tools(Numpy, Pandas etc.) to analyze data and uncover meaningful insights.
-  </p>
-  <p>
-Beyond web and data, I'm an enthusiastic <strong>DSA problem solver</strong> — I enjoy breaking down complex problems and continuously sharpening my logical thinking. I'm a good learner, a collaborative team player, and always eager to take on new challenges at the intersection of <strong>web development, data science, and problem solving</strong>.
-  </p>
-</div>
+- 🌐 I build web applications from the ground up, from concept and layout to programming and deployment.
+- 📊 I'm deeply interested in **AI/ML**, and use tools like NumPy and Pandas to analyze data and uncover insights.
+- 🧩 I enjoy **data structures and algorithms**: breaking down complex problems and sharpening my logical thinking.
+- 🤝 I'm a quick learner and a collaborative team player, always eager to take on new challenges.
 
-### Programming Languages 🌐
+### 🛠️ Tech Stack
 
-| [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python" width="36">](https://python.org/) | [<img src="https://raw.githubusercontent.com/github/explore/5b3600551e122a3277c2c5368af2ad5725ffa9a5/topics/java/java.png" alt="Java" width="36">](https://java.com/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="JavaScript" width="36">](https://developer.mozilla.org/en-US/docs/Web/JavaScript) |
-|---|---|---|
- 
-**Web & Markup**
-
-| [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" alt="HTML" width="36">](https://developer.mozilla.org/en-US/docs/Web/HTML) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" alt="CSS" width="36">](https://developer.mozilla.org/en-US/docs/Web/CSS) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flask/flask.png" alt="Flask" width="36">](https://flask.palletsprojects.com/) |
-|---|---|---|
-
-**AI / ML**
-
-| [<img src="https://raw.githubusercontent.com/github/explore/2f9f03cdca6ffad2cbaa57ef89ed22ec5c1c4483/topics/numpy/numpy.png" alt="NumPy" width="36">](https://numpy.org/) | [<img src="https://raw.githubusercontent.com/github/explore/master/topics/pandas/pandas.png" alt="Pandas" width="36">](https://pandas.pydata.org/) |
+| Area | Technologies |
 |---|---|
-
-**Tools & OS**
-
-| [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" alt="MySQL" width="36">](https://www.mysql.com/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="Git" width="36">](https://git-scm.com/) | [<img src="https://raw.githubusercontent.com/github/explore/bbd48b997e8d0bef63be093b6060a55e4eed5182/topics/visual-studio-code/visual-studio-code.png" alt="VS Code" width="36">](https://code.visualstudio.com/) |
-|---|---|---|
+| **Languages** | <img src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png" alt="" width="20"> [Python](https://www.python.org/) &nbsp; <img src="https://raw.githubusercontent.com/github/explore/main/topics/java/java.png" alt="" width="20"> [Java](https://www.java.com/) &nbsp; <img src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png" alt="" width="20"> [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) |
+| **Web** | <img src="https://raw.githubusercontent.com/github/explore/main/topics/html/html.png" alt="" width="20"> [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) &nbsp; <img src="https://raw.githubusercontent.com/github/explore/main/topics/css/css.png" alt="" width="20"> [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) &nbsp; <img src="https://skillicons.dev/icons?i=flask" alt="" width="20"> [Flask](https://flask.palletsprojects.com/) |
+| **Data / ML** | <img src="https://raw.githubusercontent.com/github/explore/main/topics/numpy/numpy.png" alt="" width="20"> [NumPy](https://numpy.org/) &nbsp; <img src="https://cdn.simpleicons.org/pandas/E70488" alt="" width="20"> [Pandas](https://pandas.pydata.org/) |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql" alt="" width="20"> [MySQL](https://www.mysql.com/) &nbsp; <img src="https://raw.githubusercontent.com/github/explore/main/topics/postgresql/postgresql.png" alt="" width="20"> [PostgreSQL](https://www.postgresql.org/) |
+| **Tools** | <img src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" alt="" width="20"> [Git](https://git-scm.com/) &nbsp; <img src="https://raw.githubusercontent.com/github/explore/main/topics/visual-studio-code/visual-studio-code.png" alt="" width="20"> [VS Code](https://code.visualstudio.com/) |
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| [🌫️ AQI Analysis](https://github.com/Manishchhaba07/DHPGroupProject) | Air Quality Index analysis — visualizing pollution trends across cities of India and world using data science tools | Python, Pandas, Seaborn, Matplotlib, Plotly |
-| [🔗LearningAboutGraphs](https://github.com/Manishchhaba07/LinkedIn_Assignment) | Analyzing student networks by identifying connections and applying graph algorithms (BFS, DFS) for enhanced insights and visualization. | Python, Pandas, Matplotlib |
-| [💰 CollabFund](https://github.com/Manishchhaba07/my-flask-project) | Flask-based collaborative crowdfunding web app with REST APIs and PostgreSQL backend | Python, Flask, PostgreSQL, HTML/CSS |
-
----
+| Project | Description | Tech | Live |
+|---|---|---|---|
+| [🎵 Dhun Music Player](https://github.com/Manishchhaba07/dhun-music-player) | Responsive music player with shuffle, repeat, liked songs and keyboard shortcuts | HTML, CSS, JavaScript | [Demo](https://manishchhaba07.github.io/dhun-music-player/) |
+| [🌫️ Air Quality Insight](https://github.com/Manishchhaba07/DHPGroupProject) | Interactive dashboard of global and Indian AQI data: rankings, yearly trends and a city map (group project) | Python, Flask, Pandas, Chart.js, Leaflet | [Demo](https://dhpgroupproject.onrender.com/) |
+| [💰 CollabFund](https://github.com/Manishchhaba07/my-flask-project) | Collaborative crowdfunding web app with REST APIs, discussions and team chat | Python, Flask, PostgreSQL, HTML/CSS, JavaScript | – |
+| [🔗 LinkedIn Network Analysis](https://github.com/Manishchhaba07/LinkedIn_Assignment) | Maps connections between students and explores them with graph algorithms (BFS, DFS) | Python, Pandas, Jupyter | – |
+| [📝 Myers Diff](https://github.com/Manishchhaba07/myers-diff-algorithm) | Command-line file comparison using the Myers shortest-edit-script algorithm (coursework) | Python | – |
 
 ### 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Manishchhaba07&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&include_all_commits=true&count_private=true" />
-&nbsp;&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manishchhaba07&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" />
+<img height="170" alt="Manish's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Manishchhaba07&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&include_all_commits=true&count_private=true" />
+<img height="170" alt="Manish's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manishchhaba07&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" />
+
+<img alt="Manish's GitHub streak" src="https://streak-stats.demolab.com?user=Manishchhaba07&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=f0883e&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" />
 
 </div>
 
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Manishchhaba07&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=f0883e&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e)](https://git.io/streak-stats)
-
-</div>
-
-<h3> 🤝🏻 Connect with Me </h3>
-<p align="center">
-<a href="https://www.linkedin.com/in/manish-chhaba-0b6319338/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-@manishchhaba-blue?style=flat&logo=linkedin"></a>
-<a href="mailto:manishchhaba06@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-manishchhaba06@gmail.com-blue?style=flat&logo=gmail"></a>
-</p>
-
-<div align="left">
-
-*let's build something great together!*
-
-</div>
+<p align="center"><em>Let's build something great together!</em></p>
